@@ -1,0 +1,96 @@
+{
+  "customerId": "CUST-1001",
+  "bank": {
+    "name": "Demo Bank of India (mock)",
+    "country": "IN",
+    "currency": "INR"
+  },
+  "profile": {
+    "firstName": "Abdul",
+    "lastName": "Rahman",
+    "dateOfBirth": "1990-04-17",
+    "email": "abdul.rahman@example.com",
+    "phone": "+91-90000-00142",
+    "address": {
+      "line1": "Flat 4B, Lakeview Residency",
+      "line2": "12th Cross, Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pinCode": "560038",
+      "country": "IN"
+    },
+    "customerSince": "2018-06-12",
+    "segment": "retail",
+    "kycStatus": "verified",
+    "preferredLanguage": "en",
+    "homeBranch": {
+      "branchId": "BR-021",
+      "name": "Indiranagar, Bengaluru",
+      "ifsc": "DEMO0000021",
+      "phone": "+91-80-0000-0100"
+    }
+  },
+  "account": {
+    "accountId": "SAV-2001",
+    "type": "savings",
+    "accountNumberMasked": "XXXXXX7713",
+    "ifsc": "DEMO0000021",
+    "currency": "INR",
+    "status": "active",
+    "openedOn": "2019-01-03",
+    "balance": 245800.0,
+    "interestRatePa": 3.0,
+    "minimumBalance": 10000.0,
+    "nominee": "registered"
+  },
+  "transactions": [
+    {
+      "txnId": "T-100101",
+      "date": "2026-11-30",
+      "description": "Salary - Acme Technologies Pvt Ltd",
+      "category": "income",
+      "amount": 95000.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100102",
+      "date": "2026-12-01",
+      "description": "UPI - BigBasket",
+      "category": "food",
+      "amount": -2840.5,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100103",
+      "date": "2026-12-02",
+      "description": "UPI - Swiggy",
+      "category": "food",
+      "amount": -640.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100104",
+      "date": "2026-12-04",
+      "description": "BESCOM Electricity Bill",
+      "category": "utilities",
+      "amount": -1960.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100105",
+      "date": "2026-12-06",
+      "description": "Rent - NEFT to landlord",
+      "category": "rent",
+      "amount": -28000.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100106",
+      "date": "2026-12-10",
+      "description": "UPI - Chai Point",
+      "category": "food",
+      "amount": -180.0,
+      "status": "pending"
+    }
+  ]
+}

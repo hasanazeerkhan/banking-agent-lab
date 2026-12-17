@@ -1,0 +1,96 @@
+{
+  "customerId": "CUST-1002",
+  "bank": {
+    "name": "Demo Bank of India (mock)",
+    "country": "IN",
+    "currency": "INR"
+  },
+  "profile": {
+    "firstName": "Rohan",
+    "lastName": "Mehta",
+    "dateOfBirth": "1984-11-02",
+    "email": "rohan.mehta@example.com",
+    "phone": "+91-90000-00187",
+    "address": {
+      "line1": "502, Sea Breeze Apartments",
+      "line2": "Carter Road, Bandra West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pinCode": "400050",
+      "country": "IN"
+    },
+    "customerSince": "2012-03-25",
+    "segment": "premier",
+    "kycStatus": "verified",
+    "preferredLanguage": "en",
+    "homeBranch": {
+      "branchId": "BR-007",
+      "name": "Bandra West, Mumbai",
+      "ifsc": "DEMO0000007",
+      "phone": "+91-22-0000-0170"
+    }
+  },
+  "account": {
+    "accountId": "SAV-2002",
+    "type": "savings",
+    "accountNumberMasked": "XXXXXX6649",
+    "ifsc": "DEMO0000007",
+    "currency": "INR",
+    "status": "active",
+    "openedOn": "2012-03-25",
+    "balance": 1842500.0,
+    "interestRatePa": 3.5,
+    "minimumBalance": 25000.0,
+    "nominee": "registered"
+  },
+  "transactions": [
+    {
+      "txnId": "T-100201",
+      "date": "2026-11-30",
+      "description": "Salary - Harbor Logistics India",
+      "category": "income",
+      "amount": 210000.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100202",
+      "date": "2026-11-30",
+      "description": "Savings interest credit",
+      "category": "interest",
+      "amount": 15820.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100203",
+      "date": "2026-12-03",
+      "description": "UPI - DMart",
+      "category": "food",
+      "amount": -4612.75,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100204",
+      "date": "2026-12-05",
+      "description": "Mahanagar Gas Bill",
+      "category": "utilities",
+      "amount": -1145.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100205",
+      "date": "2026-12-07",
+      "description": "IMPS to Priya Mehta",
+      "category": "transfer",
+      "amount": -15000.0,
+      "status": "posted"
+    },
+    {
+      "txnId": "T-100206",
+      "date": "2026-12-09",
+      "description": "UPI - Zomato",
+      "category": "food",
+      "amount": -890.0,
+      "status": "posted"
+    }
+  ]
+}
